@@ -51,6 +51,8 @@ The assessment followed a six-stage defensive workflow structured around the **O
 
 Using the **OSINT Framework** (`osintframework.com`), I navigated the **Username**, **Social Networks**, and **Images / Videos / Docs** branches to identify reputable, browser-based tools suitable for passive, zero-install reconnaissance.
 
+<img width="1133" height="807" alt="Screenshot 2026-11-28 120438" src="https://github.com/user-attachments/assets/c38b1fee-90e5-407f-b96f-5ae9b3f6df2e" />
+
 ---
 
 ## 4. Phase 1: Cross-Platform Handle Enumeration & Verification
