@@ -64,6 +64,8 @@ The primary handle (`[REDACTED_HANDLE]`) was first scanned with **WhatsMyName We
 ![WhatsMyName Web scan showing 652 processed sites and 2 Internet Archive alerts](images/02-whatsmyname-handle-scan.png)
 *Figure 2: WhatsMyName Web completed 652/652 checks, flagging two Internet Archive queries while missing the active Instagram profile.*
 
+<img width="3198" height="1344" alt="Gemini_Generated_Image_6w7vc86w7vc86w7v" src="https://github.com/user-attachments/assets/0d130e48-cf8b-4381-a207-5dc41d91e5f6" />
+
 Cross-verifying the handle via **Google Search** immediately caught the missed Instagram account. Even though the account is set to **Private**, search indexing exposed two distinct data leaks:
 
 1. **Public profile header metadata:** Display name, follower/following/post counts, and public bio attributes.
