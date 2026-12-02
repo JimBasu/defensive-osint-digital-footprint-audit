@@ -76,18 +76,15 @@ Cross-verifying the handle via **Google Search** immediately caught the missed I
 
 Running the same handle through a second enumeration tool, **Instant Username Search**, corroborated the live Instagram account (`Taken`), showed `Invalid` statuses on platforms/domains that disallow underscores, confirmed `X (Twitter)` as `Available`, and flagged two additional platforms—**HackerNews** and **ArtStation**—as `Taken`.
 
-<img width="2994" height="1408" alt="Gemini_Generated_Image_q1ls9eq1ls9eq1ls" src="https://github.com/user-attachments/assets/781c9ab7-13de-404e-809c-63439c68488c" />
-
-<img width="940" height="285" alt="image" src="https://github.com/user-attachments/assets/b37f4ed7-220f-4418-ab9c-16c0293a2b8c" />
-
 ![Instant Username Search top panel confirming Instagram Taken status](images/05-instant-username-top.png)
 *Figure 4: Instant Username Search confirmed the active Instagram account, verified `X (Twitter)` as `Available`, and flagged domain/platform underscore constraints.*
+
+<img width="2994" height="1408" alt="Gemini_Generated_Image_q1ls9eq1ls9eq1ls" src="https://github.com/user-attachments/assets/781c9ab7-13de-404e-809c-63439c68488c" />
 
 ![Instant Username Search bottom panel flagging HackerNews and ArtStation as Taken](images/06-instant-username-bottom.png)
 *Figure 5: Lower panel showing `Taken` flags for HackerNews and ArtStation requiring manual triage.*
 
-<img width="940" height="484" alt="image" src="https://github.com/user-attachments/assets/1d918eed-100e-471a-b12c-2788335b81b4" />
-
+<img width="940" height="285" alt="image" src="https://github.com/user-attachments/assets/b37f4ed7-220f-4418-ab9c-16c0293a2b8c" />
 
 ### 4.2 Manual Alert Triage & False-Positive Analysis
 
@@ -109,6 +106,8 @@ Every automated hit was manually visited and verified rather than accepted at fa
 
 ![ArtStation 404 Page not found redirect](images/08-artstation-false-positive.png)
 *Figure 8: Navigating directly to the flagged ArtStation profile redirected to `artstation.com/404`.*
+
+<img width="940" height="484" alt="image" src="https://github.com/user-attachments/assets/1d918eed-100e-471a-b12c-2788335b81b4" />
 
 **Analyst Takeaway:** Automated username checkers rely heavily on HTTP status codes and naive string matching. Treating raw output as ground truth introduces both wasted triage effort (false positives) and blind spots (false negatives); cross-tool corroboration and manual HTTP/page inspection are essential.
 
