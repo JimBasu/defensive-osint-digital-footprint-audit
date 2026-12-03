@@ -76,6 +76,10 @@ Cross-verifying the handle via **Google Search** immediately caught the missed I
 ![Google Search results indexing private Instagram profile header and public Reel comments](images/03-google-indexing-exposure.png)
 *Figure 3: Search-engine cross-verification exposed the automated false negative and confirmed that comments on public Reels remain indexed even for private accounts.*
 
+
+<img width="940" height="394" alt="image" src="https://github.com/user-attachments/assets/a7482bf8-0daa-4ee8-b509-35ac31c12831" />
+
+
 Running the same handle through a second enumeration tool, **Instant Username Search**, corroborated the live Instagram account (`Taken`), showed `Invalid` statuses on platforms/domains that disallow underscores, confirmed `X (Twitter)` as `Available`, and flagged two additional platforms—**HackerNews** and **ArtStation**—as `Taken`.
 
 ![Instant Username Search top panel confirming Instagram Taken status](images/05-instant-username-top.png)
