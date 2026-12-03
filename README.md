@@ -101,8 +101,12 @@ Every automated hit was manually visited and verified rather than accepted at fa
 ![Internet Archive 1972 CIA Reading Room OCR false positive](images/04-internet-archive-false-positive.png)
 *Figure 6: Manual inspection of the Internet Archive hit confirmed a 1972 OCR text-matching false positive.*
 
+<img width="940" height="545" alt="image" src="https://github.com/user-attachments/assets/c0c02298-5d79-433e-b5e1-207426d2471d" />
+
 ![Hacker News soft-404 returning No such user](images/07-hackernews-false-positive.png)
 *Figure 7: Hacker News returned a `No such user.` soft-404 message, disproving the automated `Taken` alert.*
+
+<img width="2219" height="480" alt="image" src="https://github.com/user-attachments/assets/44825f18-c694-4e78-bdda-de7585c5eaeb" />
 
 ![ArtStation 404 Page not found redirect](images/08-artstation-false-positive.png)
 *Figure 8: Navigating directly to the flagged ArtStation profile redirected to `artstation.com/404`.*
@@ -123,8 +127,13 @@ To evaluate whether an adversary could pivot from a public profile picture to ot
 ![TinEye result showing 0 matches across over 87 billion images](images/09-tineye-zero-matches.png)
 *Figure 9: TinEye returned zero exact-copy matches across more than 87 billion indexed images.*
 
+<img width="2081" height="496" alt="image" src="https://github.com/user-attachments/assets/6cf26838-5a87-4979-84e9-34d18f12de00" />
+
 ![Google Lens Exact matches tab showing No exact matches found](images/10-google-lens-exact-matches.png)
 *Figure 10: Google Lens corroborated the TinEye result under `Exact matches`, separating true provenance checks from visual lookalikes.*
+
+<img width="1706" height="608" alt="image" src="https://github.com/user-attachments/assets/5642b8be-7bf9-4c8d-903b-19f7bdb0f690" />
+
 
 **Limitations & Defensive Insight:**
 * A verified negative result only confirms the file is not openly crawled by those two indexes; neither engine crawls behind login walls, private accounts, or closed apps.
