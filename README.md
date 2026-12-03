@@ -64,7 +64,9 @@ The primary handle (`[REDACTED_HANDLE]`) was first scanned with **WhatsMyName We
 ![WhatsMyName Web scan showing 652 processed sites and 2 Internet Archive alerts](images/02-whatsmyname-handle-scan.png)
 *Figure 2: WhatsMyName Web completed 652/652 checks, flagging two Internet Archive queries while missing the active Instagram profile.*
 
+
 <img width="3198" height="1344" alt="Gemini_Generated_Image_6w7vc86w7vc86w7v" src="https://github.com/user-attachments/assets/0d130e48-cf8b-4381-a207-5dc41d91e5f6" />
+
 
 Cross-verifying the handle via **Google Search** immediately caught the missed Instagram account. Even though the account is set to **Private**, search indexing exposed two distinct data leaks:
 
@@ -79,12 +81,16 @@ Running the same handle through a second enumeration tool, **Instant Username Se
 ![Instant Username Search top panel confirming Instagram Taken status](images/05-instant-username-top.png)
 *Figure 4: Instant Username Search confirmed the active Instagram account, verified `X (Twitter)` as `Available`, and flagged domain/platform underscore constraints.*
 
+
 <img width="2994" height="1408" alt="Gemini_Generated_Image_q1ls9eq1ls9eq1ls" src="https://github.com/user-attachments/assets/781c9ab7-13de-404e-809c-63439c68488c" />
+
 
 ![Instant Username Search bottom panel flagging HackerNews and ArtStation as Taken](images/06-instant-username-bottom.png)
 *Figure 5: Lower panel showing `Taken` flags for HackerNews and ArtStation requiring manual triage.*
 
+
 <img width="940" height="285" alt="image" src="https://github.com/user-attachments/assets/b37f4ed7-220f-4418-ab9c-16c0293a2b8c" />
+
 
 ### 4.2 Manual Alert Triage & False-Positive Analysis
 
@@ -101,17 +107,23 @@ Every automated hit was manually visited and verified rather than accepted at fa
 ![Internet Archive 1972 CIA Reading Room OCR false positive](images/04-internet-archive-false-positive.png)
 *Figure 6: Manual inspection of the Internet Archive hit confirmed a 1972 OCR text-matching false positive.*
 
+
 <img width="940" height="545" alt="image" src="https://github.com/user-attachments/assets/c0c02298-5d79-433e-b5e1-207426d2471d" />
+
 
 ![Hacker News soft-404 returning No such user](images/07-hackernews-false-positive.png)
 *Figure 7: Hacker News returned a `No such user.` soft-404 message, disproving the automated `Taken` alert.*
 
+
 <img width="2219" height="480" alt="image" src="https://github.com/user-attachments/assets/44825f18-c694-4e78-bdda-de7585c5eaeb" />
+
 
 ![ArtStation 404 Page not found redirect](images/08-artstation-false-positive.png)
 *Figure 8: Navigating directly to the flagged ArtStation profile redirected to `artstation.com/404`.*
 
+
 <img width="940" height="484" alt="image" src="https://github.com/user-attachments/assets/1d918eed-100e-471a-b12c-2788335b81b4" />
+
 
 **Analyst Takeaway:** Automated username checkers rely heavily on HTTP status codes and naive string matching. Treating raw output as ground truth introduces both wasted triage effort (false positives) and blind spots (false negatives); cross-tool corroboration and manual HTTP/page inspection are essential.
 
