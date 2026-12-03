@@ -46,10 +46,10 @@ The assessment followed a six-stage defensive workflow structured around the **O
 | **5. Geolocation & Metadata** | Map historical location pins, timestamps, and pattern-of-life cues | Historical feed audit (2019–2026), Instagram Map |
 | **6. Mobile OS Hardening** | Audit app-level GPS access logs and enforce least privilege | Android App Permissions |
 
-![OSINT Framework tool taxonomy](images/01-osint-framework.png)
-*Figure 1: Navigating the OSINT Framework taxonomy to scope social network and username reconnaissance tools.*
 
 Using the **OSINT Framework** (`osintframework.com`), I navigated the **Username**, **Social Networks**, and **Images / Videos / Docs** branches to identify reputable, browser-based tools suitable for passive, zero-install reconnaissance.
+
+*Figure 1: Navigating the OSINT Framework taxonomy to scope social network and username reconnaissance tools.*
 
 <img width="1133" height="807" alt="Screenshot 2026-11-28 120438" src="https://github.com/user-attachments/assets/c38b1fee-90e5-407f-b96f-5ae9b3f6df2e" />
 
@@ -61,7 +61,7 @@ Using the **OSINT Framework** (`osintframework.com`), I navigated the **Username
 
 The primary handle (`[REDACTED_HANDLE]`) was first scanned with **WhatsMyName Web** across **652 sites**. The scan reported very low cross-platform reuse—flagging only **2 hits**, both on the **Internet Archive**—and notably missed an active Instagram account (**false negative**).
 
-![WhatsMyName Web scan showing 652 processed sites and 2 Internet Archive alerts](images/02-whatsmyname-handle-scan.png)
+
 *Figure 2: WhatsMyName Web completed 652/652 checks, flagging two Internet Archive queries while missing the active Instagram profile.*
 
 
@@ -73,7 +73,7 @@ Cross-verifying the handle via **Google Search** immediately caught the missed I
 1. **Public profile header metadata:** Display name, follower/following/post counts, and public bio attributes.
 2. **Public interaction leakage:** Comments left on public Instagram Reels remained indexed and searchable by handle, revealing personal interests and timestamps to unauthenticated viewers.
 
-![Google Search results indexing private Instagram profile header and public Reel comments](images/03-google-indexing-exposure.png)
+
 *Figure 3: Search-engine cross-verification exposed the automated false negative and confirmed that comments on public Reels remain indexed even for private accounts.*
 
 
@@ -82,14 +82,13 @@ Cross-verifying the handle via **Google Search** immediately caught the missed I
 
 Running the same handle through a second enumeration tool, **Instant Username Search**, corroborated the live Instagram account (`Taken`), showed `Invalid` statuses on platforms/domains that disallow underscores, confirmed `X (Twitter)` as `Available`, and flagged two additional platforms—**HackerNews** and **ArtStation**—as `Taken`.
 
-![Instant Username Search top panel confirming Instagram Taken status](images/05-instant-username-top.png)
+
 *Figure 4: Instant Username Search confirmed the active Instagram account, verified `X (Twitter)` as `Available`, and flagged domain/platform underscore constraints.*
 
 
 <img width="2994" height="1408" alt="Gemini_Generated_Image_q1ls9eq1ls9eq1ls" src="https://github.com/user-attachments/assets/781c9ab7-13de-404e-809c-63439c68488c" />
 
 
-![Instant Username Search bottom panel flagging HackerNews and ArtStation as Taken](images/06-instant-username-bottom.png)
 *Figure 5: Lower panel showing `Taken` flags for HackerNews and ArtStation requiring manual triage.*
 
 
@@ -108,21 +107,21 @@ Every automated hit was manually visited and verified rather than accepted at fa
 | **Instant Username Search** | ArtStation | Taken | Redirected to `artstation.com/404` | **False Positive** — Redirect/response handling misclassified a non-existent profile. |
 | **WhatsMyName Web** | Instagram | Not Found | Confirmed live via Google & Instant Username Search | **False Negative** — Platform anti-scraping/login walls blocked direct automated probing. |
 
-![Internet Archive 1972 CIA Reading Room OCR false positive](images/04-internet-archive-false-positive.png)
+
 *Figure 6: Manual inspection of the Internet Archive hit confirmed a 1972 OCR text-matching false positive.*
 
 
 <img width="940" height="545" alt="image" src="https://github.com/user-attachments/assets/c0c02298-5d79-433e-b5e1-207426d2471d" />
 
 
-![Hacker News soft-404 returning No such user](images/07-hackernews-false-positive.png)
+
 *Figure 7: Hacker News returned a `No such user.` soft-404 message, disproving the automated `Taken` alert.*
 
 
-<img width="2219" height="480" alt="image" src="https://github.com/user-attachments/assets/44825f18-c694-4e78-bdda-de7585c5eaeb" />
+<img width="2219" height="480" alt="image" src="https://github.com/user-attachments/assets/574bdd40-2ea4-4ebf-811a-85d583de7065" />
 
 
-![ArtStation 404 Page not found redirect](images/08-artstation-false-positive.png)
+
 *Figure 8: Navigating directly to the flagged ArtStation profile redirected to `artstation.com/404`.*
 
 
@@ -140,12 +139,12 @@ To evaluate whether an adversary could pivot from a public profile picture to ot
 1. **TinEye (Exact File-Fingerprint Matching):** Returned **`0 matches`** across over **87 billion** indexed images. Sponsored stock-photo ads beneath the result block were discarded as non-evidence.
 2. **Google Lens (Exact Matches & Visual Similarity):** Selecting the **`Exact matches`** tab corroborated TinEye with **`No exact matches found`**. Under the general `All` / `Visual matches` views, Google enforced privacy guardrails (*"For private individuals, personal details aren't identified"*) and returned unrelated hospitality photos matched solely on backlit bar composition.
 
-![TinEye result showing 0 matches across over 87 billion images](images/09-tineye-zero-matches.png)
+
 *Figure 9: TinEye returned zero exact-copy matches across more than 87 billion indexed images.*
 
 <img width="2081" height="496" alt="image" src="https://github.com/user-attachments/assets/6cf26838-5a87-4979-84e9-34d18f12de00" />
 
-![Google Lens Exact matches tab showing No exact matches found](images/10-google-lens-exact-matches.png)
+
 *Figure 10: Google Lens corroborated the TinEye result under `Exact matches`, separating true provenance checks from visual lookalikes.*
 
 <img width="1706" height="608" alt="image" src="https://github.com/user-attachments/assets/5642b8be-7bf9-4c8d-903b-19f7bdb0f690" />
